@@ -27,14 +27,6 @@ export default function Navbar() {
             </span>
             Showcase
           </Link>
-          <Link href="/interactive" className="projects">
-            <span>
-              <span>
-                <span className="arrow">{`▶`}</span>
-              </span>
-            </span>
-            Interactive
-          </Link>
         </div>
         <div className="mobile">
           <button
