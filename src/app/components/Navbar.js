@@ -22,7 +22,7 @@ export default function Navbar() {
             <span>
               <span>
                 <span className="arrow">{`▶`}</span>
-                {/* Project */}
+                Project
               </span>
             </span>
             Showcase

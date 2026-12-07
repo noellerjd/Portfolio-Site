@@ -137,7 +137,7 @@ export default function Home() {
               <h2 className="edu-subtitle">July 2024 - July 2027</h2>
               <ul className="edu-description">
                 <li>GPA: 4.0</li>
-                <li>President&apos;s list 2024-2025</li>
+                <li>President&apos;s list 2024-2027</li>
                 <li>
                   Relavent Coursework {"("}completed so far{")"}: Problem
                   Solving in Computer Science, Fundamentals of Networking,
