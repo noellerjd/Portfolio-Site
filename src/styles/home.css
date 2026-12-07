@@ -162,7 +162,18 @@ html {
 }
 
 .skills-box {
-  width: 85vw;
+  width: 100%;
+}
+
+#experience-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 70px;
+  width: 46.5vw;
+}
+
+.experience-box {
+  width: 100%;
 }
 
 .skills-detail {
@@ -231,7 +242,8 @@ html {
     width: 40vw;
   }
 
-  #skills-container {
+  #skills-container,
+  #experience-container {
     width: 80vw;
   }
 }
