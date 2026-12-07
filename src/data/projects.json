@@ -1,5 +1,12 @@
 [
   {
+    "name": "Skyrim Enchantment Codex",
+    "link": "https://github.com/noellerjd/Skyrim-MGEF-Search-Tool",
+    "short_description": "A tool that generates and html file that provides an easy to use GUI that allows the user to search through all the enchantments and magical effects in the user's skyrim game, including any added through mods.",
+    "description": "A tool that generates and html file that provides an easy to use GUI that allows the user to search through all the enchantments and magical effects in the user's skyrim game, including any added through mods.",
+    "technologies": ["Python", "HTML", "JavaScript", "Pascal", "Jekyll"]
+  },
+  {
     "name": "Hourly Update",
     "link": "/",
     "short_description": "A Python app that connects to an Oracle database to allow for hourly updates to be displayed visually on a monitor. Designed to capture whatever the user needs and allows them to screenshot the display to share with others.",

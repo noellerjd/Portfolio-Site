@@ -21,10 +21,19 @@ export default function Navbar() {
           <Link href="/projects" className="projects">
             <span>
               <span>
-                <span className="arrow">{`▶`}</span>Project
+                <span className="arrow">{`▶`}</span>
+                {/* Project */}
               </span>
             </span>
             Showcase
+          </Link>
+          <Link href="/interactive" className="projects">
+            <span>
+              <span>
+                <span className="arrow">{`▶`}</span>
+              </span>
+            </span>
+            Interactive
           </Link>
         </div>
         <div className="mobile">
@@ -49,10 +58,20 @@ export default function Navbar() {
           <Link href="/projects" className="mobile-item projects">
             <span>
               <span>
-                <span className="arrow">{`▶`}</span>Project
+                <span className="arrow">{`▶`}</span>
+                {/* Project */}
               </span>
             </span>
             Showcase
+          </Link>
+          <div className="divider" />
+          <Link href="/interactive" className="mobile-item projects">
+            <span>
+              <span>
+                <span className="arrow">{`▶`}</span>
+              </span>
+            </span>
+            Interactive
           </Link>
         </div>
       )}
