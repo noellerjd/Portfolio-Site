@@ -9,7 +9,7 @@
   {
     "name": "Skyrim Enchantment Codex",
     "link": "https://github.com/noellerjd/Skyrim-MGEF-Search-Tool",
-    "short_description": "A tool that generates and html file that provides an easy to use GUI that allows the user to search through all the enchantments and magical effects in the user's skyrim game, including any added through mods.",
+    "short_description": "A tool that generates an html file that provides an easy to use GUI that allows the user to search through all the enchantments and magical effects in the user's skyrim game, including any added through mods.",
     "description": "A tool that generates and html file that provides an easy to use GUI that allows the user to search through all the enchantments and magical effects in the user's skyrim game, including any added through mods.",
     "technologies": ["Python", "HTML", "JavaScript", "Pascal", "Jekyll"]
   },
