@@ -56,15 +56,6 @@ export default function Navbar() {
             </span>
             Showcase
           </Link>
-          <div className="divider" />
-          <Link href="/interactive" className="mobile-item projects">
-            <span>
-              <span>
-                <span className="arrow">{`▶`}</span>
-              </span>
-            </span>
-            Interactive
-          </Link>
         </div>
       )}
     </div>
